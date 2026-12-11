@@ -9,3 +9,8 @@ A structured repository documenting practical workflows, inventory control metho
 - *Data Analysis for Logistics:* KPI tracking, stock turnover analysis, and demand forecasting using Excel, SQL, and Python.
 
 ## Repository Structure
+## Professional Certifications & Domain Expertise
+- *Inventory & Procurement Management (ניהול מלאי ורכש)* — Certified by the Ministry of Economy (משרד הכלכלה).
+- *Computerized Warehouse Management (מנהל מחסן ממוחשב)* — Certified by Atid College (מכללת עתיד).
+- *SAP S/4HANA Implementation (MM/FI)* — End-to-end procurement, inventory valuation, and warehouse ERP workflows.
+-
